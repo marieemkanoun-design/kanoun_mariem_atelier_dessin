@@ -1,0 +1,114 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #eef2f7;
+    margin: 0;
+    padding: 20px;
+    text-align: center;
+    color: #333;
+}
+
+/* Animation CSS d'apparition de l'interface */
+@keyframes apparition {
+    from {
+        opacity: 0;
+        transform: translateY(-15px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.conteneur {
+    max-width: 860px;
+    margin: auto;
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    animation: apparition 0.6s ease;
+}
+
+h1 {
+    margin-top: 0;
+    color: #2c3e50;
+}
+
+/* Barre d'outils */
+.barre-outils {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    background: #f8fafc;
+    padding: 12px;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    border: 1px solid #ddd;
+}
+
+/* Boutons avec animation CSS au survol */
+button {
+    padding: 8px 14px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    background: #ffffff;
+    cursor: pointer;
+    font-weight: bold;
+    transition: transform 0.2s, background-color 0.2s;
+}
+
+button:hover {
+    transform: scale(1.06);
+    background-color: #e2e8f0;
+}
+
+/* Bouton de l'outil sélectionné */
+button.actif {
+    background-color: #3498db;
+    color: white;
+    border-color: #2980b9;
+}
+
+#btnSauvegarder {
+    background-color: #27ae60;
+    color: white;
+    border-color: #219150;
+}
+
+#btnEffacer:hover {
+    background-color: #e74c3c;
+    color: white;
+}
+
+/* Pastilles de couleurs */
+.couleurs {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.btn-couleur {
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    padding: 0;
+    border: 2px solid #fff;
+    box-shadow: 0 0 3px rgba(0, 0, 0, 0.4);
+}
+
+/* Toile de dessin */
+canvas {
+    border: 2px solid #2c3e50;
+    border-radius: 8px;
+    background-color: #ffffff;
+    cursor: crosshair;
+    max-width: 100%;
+}
+
+.aide {
+    font-size: 13px;
+    color: #666;
+    margin-top: 10px;
+}
