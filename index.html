@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Application de Dessin</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="conteneur">
+        <h1>Mon Atelier de Dessin</h1>
+        <div class="barre-outils">
+            <button id="btnPinceau" class="actif">Pinceau (B)</button>
+            <button id="btnGomme">Gomme (E)</button>
+
+            <div class="couleurs">
+                <button class="btn-couleur" data-couleur="#000000" style="background: #000000;"></button>
+                <button class="btn-couleur" data-couleur="#e74c3c" style="background: #e74c3c;"></button>
+                <button class="btn-couleur" data-couleur="#3498db" style="background: #3498db;"></button>
+                <button class="btn-couleur" data-couleur="#2ecc71" style="background: #2ecc71;"></button>
+                <button class="btn-couleur" data-couleur="#f1c40f" style="background: #f1c40f;"></button>
+                <input type="color" id="choixCouleur" value="#000000" title="Autre couleur">
+            </div>
+
+            <label for="choixTaille">
+                Taille : <span id="valeurTaille">5</span> px
+                <input type="range" id="choixTaille" min="2" max="40" value="5">
+            </label>
+
+       
+            <button id="btnEffacer">Effacer tout</button>
+            <button id="btnSauvegarder">Sauvegarder (S)</button>
+        </div>
+
+       
+        <canvas id="monCanvas" width="800" height="480"></canvas>
+
+        <p class="aide">
+            Raccourcis clavier : <strong>B</strong> (Pinceau) | <strong>E</strong> (Gomme) | <strong>+ / -</strong> (Taille) | <strong>S</strong> (Sauvegarder)
+        </p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
